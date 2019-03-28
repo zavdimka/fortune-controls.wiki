@@ -2,6 +2,7 @@ Fortune motor kit requres from 12V up to 35V of DC power supply. Current limited
 For start you need connect 3 pin connector from wheel to controller and 5 pin sensor connector. Don't swap any wires.
 To connect rs485 use microfit connectors 43025-0400. 
 <img src="rs485 pinout.JPG" width="400">
+
 If you want to resolder wires use solder station, not hot air.
 
 Base view 
