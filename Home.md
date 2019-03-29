@@ -1,6 +1,6 @@
 Welcome to the fortune-controls wiki!
 
-<img src="motor_promo_eng_web.jpg" width="400">
+<img src="motor_promo_eng_web.jpg" width="700">
 
 
 
