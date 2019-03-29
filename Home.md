@@ -1,10 +1,11 @@
 Welcome to the fortune-controls wiki!
 
-Fortune motor is powerfull hight resolution solithion for robotics and mechanical applications.
-Kit conteins 6.5 inch weel and controller.
 
-It's requres from 12 up to 35v power supply. 
-ModBus RTU over RS485 is using for comunication.
+Fortune motor is powerful high resolution solution for robotics and mechanical applications.
+Kit contains 6.5 inch wheel and controller.
+
+It's requires from 12 up to 35v power supply. 
+ModBus RTU over RS485 is using for communication.
 Intro divided in to parts
 1. [[Electrical connection|Electric connection]]
 2. Using python lib for control
