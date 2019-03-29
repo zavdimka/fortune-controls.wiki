@@ -1,5 +1,8 @@
 Welcome to the fortune-controls wiki!
 
+<img src="motor_promo_eng_web.JPG" width="400">
+
+
 
 Fortune motor is powerful high resolution solution for robotics and mechanical applications.
 Kit contains 6.5 inch wheel and controller.
