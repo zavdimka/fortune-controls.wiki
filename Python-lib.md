@@ -27,6 +27,8 @@ with open('config.json', 'r') as f:
 M = X4Motor(client, settings=config ) 
 ```
 
+Before work with wheel you need to set up some limits and constants in controller to customized it for yous task.
+
 `setMode(value)` or Mode in dict set up mode in which wheel will be work. PWM, Angle and Speed are available.
 
 'setStepsPerMM` or _StepsPerMM_ in dict set up ratio between steps and dimension of steps. By default is 1. So it mean that 3840 steps is full turn. If it will be 71.06 1 step become 10 mm. If 7.106 1 step become 1 mm. It's usfull if you wont to forget about 3840 per full turn.
@@ -72,5 +74,3 @@ Some examples of json for 6S 22V power.
     }
 ```
 
-
-Before work with wheel you need to set up some limits and constants in controller to customized it for yous task.
