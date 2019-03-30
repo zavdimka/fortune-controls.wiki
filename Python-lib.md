@@ -18,7 +18,8 @@ Before next step you need to know id of you controller. By default they all have
 If no exception accrues motor connected. Now you can set up any parameters you need but to make it simply it's possible
 to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict.
 
-```with open('config.json', 'r') as f:
+```
+with open('config.json', 'r') as f:
      config = json.loads(f.read())
 M = X4Motor(client, settings=config ) 
 ```
