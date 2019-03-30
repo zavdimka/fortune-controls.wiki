@@ -1,4 +1,4 @@
-Fortune motor kit requres from 12V up to 35V of DC power supply. Current limited by software but 32A is total maximum. 
+Fortune motor kit requres from 12V up to 35V of DC power supply. Current is limited by software but 32A is total maximum. 
 For start you need connect 3 pin connector from wheel to controller and 5 pin sensor connector. Don't swap any wires.
 To connect rs485 use microfit connectors 43025-0400. 
 <img src="rs485 pinout.JPG" width="400">
