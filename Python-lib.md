@@ -17,7 +17,7 @@ Before next step you need to know id of you controller. By default they all have
 `M = X4Motor(client, id=id)`
 
 If no exception accrues motor connected. Now you can set up any parameters you need but to make it simply it's possible
-to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict.
+to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict. In this case _id_ must be in dict. By default it 1.
 
 ```
 with open('config.json', 'r') as f:
@@ -25,7 +25,13 @@ with open('config.json', 'r') as f:
 M = X4Motor(client, settings=config ) 
 ```
 
+'setStepsPerMM` or _StepsPerMM_ in dict set up ratio between steps and dimension of steps. By default is 1. So it mean that 3840 steps is full turn. If it will be 71.06 1 step become 10 mm. If 7.106 1 step become 1 mm. It's usfull if you wont to forget about 3840 per full turn.
+
 `setIlimit(value)` or _Ilimit_ in dict set up limitation of current from power supply. value is float in A.
+
+`setVlimit(value)` or _V_min_ in dict set up minimum input voltage to prevent battery from full discharge and mosfeet driver from under voltage. Minimum 12, max 40
+
+`TimeOut(value)` or _TimeOut_ in dict set up timeout in msec. If since last command elapsed time exceeded this limit all power part disabled. It use full for debug if you program hangup.
 
 
 
