@@ -18,7 +18,9 @@ If no exception accrues motor connected. Now you can set up any parameters you n
 to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict.
 
 `with open('config.json', 'r') as f:`
+
 `     config = json.loads(f.read())`
+
 `M = X4Motor(client, settings=config ) `
 
 `setIlimit(value)` or _Ilimit_ in dict set up limitation of current from power supply. value is float in A.
