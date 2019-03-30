@@ -14,7 +14,9 @@ client.connect()
 
 Before next step you need to know id of you controller. By default they all have id 1 but you can change it.
 
-`M = X4Motor(client, id=id)`
+```python
+M = X4Motor(client, id=id)
+```
 
 If no exception accrues motor connected. Now you can set up any parameters you need but to make it simply it's possible
 to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict. In this case _id_ must be in dict. By default it 1.
