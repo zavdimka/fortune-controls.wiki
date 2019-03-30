@@ -43,6 +43,34 @@ M = X4Motor(client, settings=config )
 
 `setPWM_inc_limit(value)` or _PWM_inc_limit_ in dict limits sharp pwm changes. By default it 0 that mean this future disabled. 
 
+`setAngle_PID_P(value)` or _Angle_PID_P_ in dict set up Angle P part of PID
+
+`setAngle_PID_I(value)` or _Angle_PID_I_ in dict set up Angle I part of PID
+
+`setAngle_PID_I_limit(value)` or Angle_PID_I_limit in dict setup saturation value for I part. 
+
+`setSpeed_PID_P(value)` or _Speed_PID_P_ in dict set up Angle P part of PID
+
+`setSpeed_PID_I(value)` or _Speed_PID_I_ in dict set up Angle I part of PID
+
+`setSpeed_PID_I_limit(value)` or _Speed_PID_I_limit_ in dict setup saturation value for I part. 
+
+Some examples of json for 6S 22V power.
+```json
+{
+      "id": 1,
+      "Mode": "Angle",
+      "PWM_Limit" : 200,
+      "PWM_inc_limit" : 2,
+      "I_limit": 5.0,
+      "V_min": 11.0,
+      "Angle_PID_P" : 100,
+      "Angle_PID_I" : 1,
+      "StepsPerMM": 71.06,
+      "TimeOut" : 1000,
+      "Reverse": 1
+    }
+```
 
 
 Before work with wheel you need to set up some limits and constants in controller to customized it for yous task.
