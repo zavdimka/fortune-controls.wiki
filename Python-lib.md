@@ -5,7 +5,8 @@ So for start communication you need to make client. Example for windows with usb
 
 `from pymodbus.client.sync import ModbusSerialClient as ModbusClient`
 
-```client= ModbusClient(method = "rtu", port="COM7", stopbits = 1,
+```
+client= ModbusClient(method = "rtu", port="COM7", stopbits = 1,
                      bytesize = 8, parity = 'N', baudrate= 115200,
                      timeout = 0.8 )
 client.connect()
