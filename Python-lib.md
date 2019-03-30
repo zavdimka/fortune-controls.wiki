@@ -8,7 +8,8 @@ So for start communication you need to make client. Example for windows with usb
 ```client= ModbusClient(method = "rtu", port="COM7", stopbits = 1,
                      bytesize = 8, parity = 'N', baudrate= 115200,
                      timeout = 0.8 )
-client.connect()```
+client.connect()
+```
 
 Before next step you need to know id of you controller. By default they all have id 1 but you can change it.
 
@@ -19,7 +20,8 @@ to replace id with dict of parapets that you wont to set up. For example it can 
 
 ```with open('config.json', 'r') as f:
      config = json.loads(f.read())
-M = X4Motor(client, settings=config ) ```
+M = X4Motor(client, settings=config ) 
+```
 
 `setIlimit(value)` or _Ilimit_ in dict set up limitation of current from power supply. value is float in A.
 
