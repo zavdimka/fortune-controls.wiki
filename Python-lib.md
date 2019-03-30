@@ -3,7 +3,7 @@ For Windows based system name looks like COM1, COM7, etc. Replace number accordi
 On Linux based systems name looks like /dev/ttyUSB1 or /dev/ttyS1 depending USB-UART you using or hardware uart.
 So for start communication you need to make client. Example for windows with usb-uart on COM7
 
-```
+```python
 from pymodbus.client.sync import ModbusSerialClient as ModbusClient
 
 client= ModbusClient(method = "rtu", port="COM7", stopbits = 1,
@@ -19,7 +19,7 @@ Before next step you need to know id of you controller. By default they all have
 If no exception accrues motor connected. Now you can set up any parameters you need but to make it simply it's possible
 to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict. In this case _id_ must be in dict. By default it 1.
 
-```
+```python
 with open('config.json', 'r') as f:
      config = json.loads(f.read())
 M = X4Motor(client, settings=config ) 
