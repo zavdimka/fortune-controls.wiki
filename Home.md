@@ -14,12 +14,12 @@ Each controller has the ability to track its speed, temperature, wheel position,
 
 All series servos use from 12v up to 40v working voltage, so it can used with 4-9S Lipo batteries
 
-To achieve industrial standers we select RS485 for communication. It's simple and can be easily controlled by arduino and raspberry pi but strong enough for high noise cases. 
+To achieve industrial standers we select RS485 for communication. It's simple and can be easily controlled by arduino and raspberry pi but strong enough for high noise environment.
 
 There 3 different algorithms can be selected to control wheel
-1. PWM, it's like standard brushed DC motor
-2. Angle PID control, it's like standard industrial servo motor from CNC machines
-3. Speed PID control, it's based on angle control to calculate speed
+1. PWM, like standard brushed DC motor
+2. Angle PID control, like standard industrial servo motor from CNC machines
+3. Speed PID control, based on angle control to calculate speed
 
 
 Intro divided in to parts
