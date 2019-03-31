@@ -60,7 +60,7 @@ Before work with wheel you need to set up some limits and constants in controlle
 `setSpeed_PID_I_limit(value)` or _Speed_PID_I_limit_ in dict setup saturation value for I part. 
 
 Some examples of json for 6S 22V power.
-```hjson
+```json5
 {
       "id": 1,
       "Mode": "Angle",
@@ -75,4 +75,9 @@ Some examples of json for 6S 22V power.
       "Reverse": 1
     }
 ```
+You can save setting to flash, but better to load them every time at startup.
+`save2flash()` - saves to flash. But remember only 10k times it's available.
+
+To change id call `setID(newid)` and then `save2flash()`. If you don't save to flash it wouldn't save after power off.
+
 
