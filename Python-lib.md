@@ -60,7 +60,7 @@ Before work with wheel you need to set up some limits and constants in controlle
 `setSpeed_PID_I_limit(value)` or _Speed_PID_I_limit_ in dict setup saturation value for I part. 
 
 Some examples of json for 6S 22V power.
-```json
+```hjson
 {
       "id": 1,
       "Mode": "Angle",
