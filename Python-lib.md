@@ -19,11 +19,13 @@ M = X4Motor(client, id=id)
 ```
 
 If no exception accrues motor connected. Now you can set up any parameters you need but to make it simply it's possible
-to replace id with dict of parapets that you wont to set up. For example it can be load from json to dict. In this case _id_ must be in dict. By default it 1.
+to replace id with dict of parapets that you wont to set up. For example it can be load from json or hjson to dict. In this case _id_ must be in dict. By default it 1.
 
 ```python
+import hjson
+
 with open('config.json', 'r') as f:
-     config = json.loads(f.read())
+     config = hjson.loads(f.read())
 M = X4Motor(client, settings=config ) 
 ```
 
@@ -62,10 +64,10 @@ Some examples of json for 6S 22V power.
 {
       "id": 1,
       "Mode": "Angle",
-      "PWM_Limit" : 200,
-      "PWM_inc_limit" : 2,
-      "I_limit": 5.0,
-      "V_min": 11.0,
+      "PWM_Limit" : 200, //increase if its to slow
+      "PWM_inc_limit" : 2, //increase if its reacts to slow
+      "I_limit": 5.0, 
+      "V_min": 12.0, 
       "Angle_PID_P" : 100,
       "Angle_PID_I" : 1,
       "StepsPerMM": 71.06,
