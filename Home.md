@@ -24,7 +24,7 @@ There 3 different algorithms can be selected to control wheel
 
 Intro divided in to parts
 1. [[Electrical connection|Electric connection]]
-2. [[Util tools|Util tools]]
+2. [[Utils tools|Utils tools]]
 3. [[Using python lib for control|Python lib]]
 4. Low level cominucation describe modbus registers behevior.
 5. Examples of building robots using this kit
