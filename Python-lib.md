@@ -87,6 +87,7 @@ To change modbus id call `setID(newid)` and then `save2flash()`. If you don't sa
 ## Reading and write data
 
 Library have a few methods to get data from controller.
+
 `dstep` - it's property, when read - gets distance since last read. when write sets increment since last write.
 
 `step` - like dstep but read and write absolute position
