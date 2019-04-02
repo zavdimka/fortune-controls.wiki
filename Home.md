@@ -1,4 +1,4 @@
-Welcome to the fortune-controls wiki!
+## Welcome to the fortune-controls wiki!
 
 <img src="motor_promo_eng_web.jpg" width="700">
 
@@ -22,13 +22,13 @@ There 3 different algorithms can be selected to control wheel
 3. Speed PID control, based on angle control to calculate speed
 
 
-# To start work you need
+## To start work you need
 1. Configure modbus id
 2. Write you oun json config or take preset.
 3. Start with example code and enjoy it!
 
 
-Intro divided in to parts
+## Intro divided in to parts
 1. [[Electrical connection|Electric connection]]
 2. [[Utils tools|Utils tools]]
 3. [[Using python lib for control|Python lib]]
