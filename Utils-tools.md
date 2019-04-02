@@ -1,10 +1,11 @@
 To make configuration easy we have util. 
 To run it you need to have python 3.7 on your system.
+Also `pymodbus, coloredlogs` library's are required to run script.
 It use full for update firmware and change modbus id
 
 To save firmware use `python3 flasher.py COM5 R -f \path\to\save\hex -a 2`
 
-Were COM5 or /dev/ttyUSB0 - path to serial port and the last is path to write file. _R_ - means read. -f - path to file, -a - modbus addres or id.
+Were COM5 or /dev/ttyUSB0 - path to serial port and the last is path to write file. _R_ - means read. -f - path to file, -a - modbus address or id.
 
 To update firmware use `python3 flasher.py COM5 W -f \path\to\new\hex -a 2`
 
@@ -12,4 +13,4 @@ Where W - means write.
 
 To change modbus id use `python3 flasher.py COM5 I -a 2 -i 3`
 
-Whare _-a_ 2 - old modbus id, _-i_ 3 - new modbus id, _I_ means deal with modbus id. Changes saves to flash.
+Where _-a_ 2 - old modbus id, _-i_ 3 - new modbus id, _I_ means deal with modbus id. Changes saves to flash.
