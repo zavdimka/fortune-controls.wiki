@@ -22,6 +22,12 @@ There 3 different algorithms can be selected to control wheel
 3. Speed PID control, based on angle control to calculate speed
 
 
+# To start work you need
+1. Configure modbus id
+2. Write you oun json config or take preset.
+3. Start with example code and enjoy it!
+
+
 Intro divided in to parts
 1. [[Electrical connection|Electric connection]]
 2. [[Utils tools|Utils tools]]
