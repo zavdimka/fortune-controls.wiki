@@ -48,6 +48,8 @@ Before work with wheel you need to set up some limits and constants in controlle
 
 `setPWM_inc_limit(value)` or _PWM_inc_limit_ in dict limits sharp pwm changes. By default it 0 that mean this future disabled. 
 
+`setTempShutDown` or _TempShutDown_ in dict to set up temperature of shutdown.
+
 `setAngle_PID_P(value)` or _Angle_PID_P_ in dict set up Angle P part of PID
 
 `setAngle_PID_I(value)` or _Angle_PID_I_ in dict set up Angle I part of PID
@@ -73,7 +75,8 @@ Some examples of json for 6S 22V power.
       "Angle_PID_I" : 1,
       "StepsPerMM": 71.06,
       "TimeOut" : 1000,
-      "Reverse": 1
+      "TempShutDown" : 75,
+      "Reverse": 0
     }
 ```
 You can save setting to flash, but better to load them every time at startup.
@@ -81,7 +84,7 @@ You can save setting to flash, but better to load them every time at startup.
 
 To change modbus id call `setID(newid)` and then `save2flash()`. If you don't save to flash it wouldn't save after power off.
 
-## Reading data
+## Reading and write data
 
 Library have a few methods to get data from controller.
 `dstep` - it's property, when read - gets distance since last read. when write sets increment since last write.
@@ -94,14 +97,19 @@ Library have a few methods to get data from controller.
 
 `pwm` - get current pwm and set pwm
 
+## Read data
+
 `error` - get current error. reading clears error flags.
 
 `release()` - disable motor power part. Encoder still working.
-
-`setTimeout()` - sets timeout after which release will be called.
 
 `readV()` - get current voltage in power line. Answer in volts.
 
 `readI()` - get current current in power line. Answer in amps.
 
+## Write data
+
+`setTimeout()` - sets timeout after which release will be called.
+
+'setTempShutDown(value)` - set temperature shutdown
 
