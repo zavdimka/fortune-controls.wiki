@@ -112,5 +112,5 @@ Library have a few methods to get data from controller.
 
 `setTimeout()` - sets timeout after which release will be called.
 
-'setTempShutDown(value)` - set temperature shutdown
+`setTempShutDown(value)` - set temperature shutdown
 
