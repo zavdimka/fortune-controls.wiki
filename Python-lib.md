@@ -1,3 +1,4 @@
+## Configuration
 For communication you need serial port that connected to controller or controllers.
 For Windows based system name looks like COM1, COM7, etc. Replace number according to you system.
 On Linux based systems name looks like /dev/ttyUSB1 or /dev/ttyS1 depending USB-UART you using or hardware uart.
@@ -79,5 +80,28 @@ You can save setting to flash, but better to load them every time at startup.
 `save2flash()` - saves to flash. But remember only 10k times it's available.
 
 To change modbus id call `setID(newid)` and then `save2flash()`. If you don't save to flash it wouldn't save after power off.
+
+## Reading data
+
+Library have a few methods to get data from controller.
+`dstep` - it's property, when read - gets distance since last read. when write sets increment since last write.
+
+`step` - like dstep but read and write absolute position
+
+`mode` - get and set working mode
+
+`speed` - get real speed and set speed
+
+`pwm` - get current pwm and set pwm
+
+`error` - get current error. reading clears error flags.
+
+`release()` - disable motor power part. Encoder still working.
+
+`setTimeout()` - sets timeout after which release will be called.
+
+`readV()` - get current voltage in power line. Answer in volts.
+
+`readI()` - get current current in power line. Answer in amps.
 
 
