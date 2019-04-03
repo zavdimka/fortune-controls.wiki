@@ -114,3 +114,6 @@ Library have a few methods to get data from controller.
 
 `setTempShutDown(value)` - set temperature shutdown
 
+`setIlimit(value)`  - set current limit
+
+`setVlimit(value)` - set voltage limit
