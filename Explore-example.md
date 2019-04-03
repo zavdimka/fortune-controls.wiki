@@ -8,7 +8,7 @@ sys.path.append('../Lib')
 ```
 Import all lib neded
 ```python
-from pymodbus.client.sync import ModbusSerialClient as ModbusClient #initialize a serial RTU client instance
+from pymodbus.client.sync import ModbusSerialClient as ModbusClient
 from x4motor import X4Motor
 import time
 import hjson
