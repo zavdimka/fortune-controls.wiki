@@ -3,33 +3,31 @@
 <img src="motor_promo_eng_web.jpg" width="700">
 
 
-**Fortune motor** is powerful high resolution solution for robotics and mechanical applications.
-Kit contains 6.5 inch wheel and controller.
+**Fortune motor** is a powerful high resolution solution for robotics and mechanical applications.
+The kit contains 6.5 inch wheel and controller.
 
-**The outstanding feature** of this wheel is that we find way to build in incremental encoder with 3840 counts per full turn. That means that we use only 5 wires from encoder and 3 power wires from coils. No external shafts and encoders requires. 
+**The outstanding feature** of this wheel is a build-in incremental encoder with 3840 counts per revolution (CPR). So it does not require external shafts or external encoders.  
 
-**All of the sensor management and position control** is handled by the servo's built-in micro-controller. This distributed approach leaves your main controller free to perform other functions.
+**All of the sensor management and position control** is handled by the micro-controller in controller unit. This distributed approach leaves your main controller free to perform other functions.
 
-Each controller has the ability to track its speed, temperature, wheel position, voltage, and load. Implemented PID control algorithm used to maintain shaft position can be adjusted individually for each wheel, allowing you to control the speed and strength of the motor's response.
+Each controller has the ability to track its speed, temperature, wheel position, voltage, and load. Implemented PID control algorithm is used to maintain shaft position and can be adjusted individually for each wheel, enabling to control the speed and torque.
 
-All series servos use from 12v up to 40v working voltage, so it can used with 4-9S Lipo batteries
+To achieve industrial standards RS485 is used for communication. It's rather simple and can be easily controlled by arduino or raspberry pi but also strong enough for high-noise environment.
 
-To achieve industrial standers we select RS485 for communication. It's simple and can be easily controlled by arduino and raspberry pi but strong enough for high noise environment.
-
-There 3 different algorithms can be selected to control wheel
-1. PWM, like standard brushed DC motor
-2. Angle PID control, like standard industrial servo motor from CNC machines
-3. Speed PID control, based on angle control to calculate speed
+There are 3 different algorithms to control the wheel:
+1. PWM (standard control for brushed DC motors)
+2. Angle PID (standard control for industrial servo motors from CNC machines)
+3. Speed PID 
 
 
-## To start work you need
+## To start:
 1. Configure modbus id
-2. Write you oun json config or take preset.
-3. Start with example code and enjoy it!
+2. Write you own json config or take present.
+3. Start with an example code and enjoy it!
 
 
-## Intro divided in to parts
+## Intro is divided into parts
 1. [[Electrical connection|Electric connection]]
-2. [[Utils tools|Utils tools]]
+2. [[Utils/tools|Utils tools]]
 3. [[Using python lib for control|Python lib]]
-4. [[Explore example|Explore example]]
+4. [[Explore an example|Explore example]]
