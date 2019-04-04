@@ -26,7 +26,7 @@ There are 3 different algorithms to control the wheel:
 3. Start with an example code and enjoy it!
 
 
-## Intro is divided into parts
+## Intro is divided into parts:
 1. [[Electrical connection|Electric connection]]
 2. [[Utils/tools|Utils tools]]
 3. [[Using python lib for control|Python lib]]
