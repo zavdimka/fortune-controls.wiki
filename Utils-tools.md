@@ -14,7 +14,7 @@ To start scan use `python x4.py scan /dev/ttyUSB0 `. Replace `/dev/ttyUSB0` with
 To change modbus it use `python x4.py settings /dev/ttyUSB0 -n 1 -m 10` where 1 old id and 10 is new one id. 
 
 ## Firmware update
-We moved from files and move all staff to clouds. Now customers have access to all firmwares. All software protected by AES encryption and double checks CRC. No more files wis firmwares, only access to internet required for update. 
+We moved from files and move all staff to clouds. Now customers have access to all firmwares. All software protected by AES encryption and double checks CRC. No more files with firmwares, only access to internet required for update. 
 
 ### List available firmware
 To get list use `python x4.py list /dev/ttyUSB0 -n 10` where 10 is modbus id to deal with. Change it according your id table. 
