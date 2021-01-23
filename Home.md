@@ -21,13 +21,14 @@ There are 3 different algorithms to control the wheel:
 
 
 ## To start:
-1. Configure modbus id
-2. Write you own json config or take present.
-3. Start with an example code and enjoy it!
+1. Make electrical connection. Connect supply and rs-485.
+2. Configure modbus id
+3. Write you own json config or take present.
+4. Start with an example code and enjoy it!
 
 
 ## Intro is divided into parts:
 1. [[Electrical connection|Electric connection]]
-2. [[Utils/tools|Utils tools]]
+2. [[Utils|Utils tools]]
 3. [[Using python lib for control|Python lib]]
 4. [[Explore an example|Explore example]]
