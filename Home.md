@@ -32,3 +32,4 @@ There are 3 different algorithms to control the wheel:
 2. [[Utils|Utils tools]]
 3. [[Using python lib for control|Python lib]]
 4. [[Explore an example|Explore example]]
+5. [[Main features| Main features]]
