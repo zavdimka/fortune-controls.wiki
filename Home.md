@@ -2,6 +2,15 @@
 
 <img src="motor_promo_eng_web.jpg" width="700">
 
+## General characteristics
+
+* Power supply: 12..45V
+* Continuous current: up to 15A, 30A peak
+* Peak current: up to 50A
+* Vector PWM increase torque up to 20%
+* Torque: 7.5  N·m peak 20 N·m
+* Resolution: 3840 CPR for custom wheels* (~0.094 degree)
+* Dimensions: 43mm x 74mm
 
 **Fortune motor** is a powerful high resolution solution for robotics and mechanical applications.
 The kit contains 6.5 inch wheel and controller.
